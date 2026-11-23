@@ -10,7 +10,7 @@ ModularStationsGantryFix
 
 # SHORT DESCRIPTION
 
-Stops the crash when looking at a Modular Stations 2.0.6 gantry on game 1.2.5.1. Switches itself off once Modular Stations is updated.
+Stops the crash when looking at a Modular Stations 2.0.6 gantry on game 1.2.5.1. Turns off once Modular Stations updates.
 
 # FULL DESCRIPTION
 
